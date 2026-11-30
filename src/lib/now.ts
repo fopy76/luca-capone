@@ -27,14 +27,14 @@ export type NowTeaserItem = {
 }
 
 // ISO date: used by <time dateTime>, JSON-LD dateModified, and sitemap lastModified.
-export const nowLastUpdated = "2026-11-23"
-export const nowLastUpdatedDisplay = "November 23, 2026"
+export const nowLastUpdated = "2026-11-30"
+export const nowLastUpdatedDisplay = "November 30, 2026"
 
 // Curated one-liners for the landing-page teaser.
 export const nowTeaserItems: NowTeaserItem[] = [
   {
     label: "Shipping",
-    text: "Thirty Shorts between two YouTube channels, five of them in the past week. Kikko and PairHabit are live and steady.",
+    text: "A third Shorts channel went live this week: fifteen videos in its first four days, five a day. Kikko and PairHabit are live and steady.",
   },
   {
     label: "Writing",
@@ -42,7 +42,7 @@ export const nowTeaserItems: NowTeaserItem[] = [
   },
   {
     label: "Learning",
-    text: "Distribution, the skill I never built. I'm practising it on short-form video, where the feedback arrives in hours instead of months. Friday's review found my posting schedule was burying my own videos.",
+    text: "Distribution, the skill I never built. I'm practising it on short-form video, where the feedback arrives in hours instead of months. Last week's review turned into a rule: five a day in fixed slots, instead of publishing in bursts.",
   },
 ]
 
@@ -61,7 +61,7 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "PairHabit",
         description:
-          "On the App Store. A couples habit tracker with shared micro-habits and reward stakes. Still the product I've launched the most, and still waiting on the same thing Kikko is waiting on: me getting better at distribution. A parent will type \"school email calendar\" into a search box; a couple doesn't type the reason they'd install a habit app. Easier words first, then the same lesson comes back here.",
+          "On the App Store. A couples habit tracker with shared micro-habits and reward stakes. Still the product I've launched the most, and still waiting on the same thing Kikko is waiting on: me getting better at distribution. A parent will type \"school email calendar\" into a search box; a couple doesn't type the reason they'd install a habit app. Easier words first, then the same lesson comes back here. This week it got the first piece of that: a new post on PairHabit's own site, written for couples whose days barely overlap and for the words they would actually type, rather than for people who already know the app.",
         href: "https://apps.apple.com/app/id6759855681",
         external: true,
       },
@@ -86,9 +86,9 @@ export const nowBlocks: NowBlock[] = [
     heading: "Creating",
     items: [
       {
-        title: "Two YouTube Shorts channels",
+        title: "Three YouTube Shorts channels",
         description:
-          "Both started this month, thirty Shorts between them now, five of those in the past week. Animated in code rather than filmed: no camera, no face, nothing that needs me to be presentable at 6am. I'm keeping the names to myself for now. When I last read the numbers, the best Short had about 1,500 views and the worst had four, for the same effort per video. That spread is the whole reason I'm doing it, and it teaches me more about what makes someone click than another month of planning would. Running two at once is the cheapest test I could think of for whether the format travels or the topic does. So far the topic matters more than the format. This week I also started packaging each Short for Instagram and TikTok, so one video gets three shots instead of one.",
+          "All three started in the past two months, and the third went live this week: fifteen Shorts in its first four days, five a day in fixed slots. Animated in code rather than filmed: no camera, no face, nothing that needs me to be presentable at 6am. I'm keeping the names to myself for now. When I last read the numbers, the best Short had about 1,500 views and the worst had four, for the same effort per video. That spread is the whole reason I'm doing it, and it teaches me more about what makes someone click than another month of planning would. Every Short now goes to Instagram and TikTok as well, so one video gets three shots instead of one, and the newest channel had both of those running on day one instead of three weeks in. Running three at once is the cheapest test I could think of for whether the format travels or the topic does. So far the topic matters more than the format.",
       },
       {
         title: "Second-Act Builders",
@@ -119,22 +119,22 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "Distribution, the skill I never built",
         description:
-          "I can ship a product in a weekend. I had no idea how to get one found, and after twenty months of building I stopped pretending that was a scheduling problem. This month I moved the practice off my own products and onto two YouTube channels, because the loop there is hours instead of months: publish, read the number, publish again. I'd already worked through the marketing books and the channels that hold up. This is the part where I stop reading and run the plays, on something I don't mind getting wrong. Then I bring what works back to Kikko and PairHabit.",
+          "I can ship a product in a weekend. I had no idea how to get one found, and after twenty months of building I stopped pretending that was a scheduling problem. I moved the practice off my own products and onto three YouTube channels, because the loop there is hours instead of months: publish, read the number, publish again. I'd already worked through the marketing books and the channels that hold up. This is the part where I stop reading and run the plays, on something I don't mind getting wrong. The first piece came back to PairHabit this week, as a post written for the words someone would actually search rather than for the product.",
       },
       {
         title: "What actually makes a short get watched",
         description:
-          "The first second decides it. After that it's a question you want answered before you've decided to care, and a reason to still be there at the end. Thirty Shorts across two channels so far, and there's now a slot in the week, Friday afternoon, where I read the 48-hour and 7-day numbers on every one of them instead of guessing. The first review told me something about me rather than about the videos: I had been publishing in bursts, several in a day and then nothing for days, which buried half of them under my own uploads. The schedule turned out to matter as much as the video. That's the opposite of how I launched every product before this.",
+          "The first second decides it. After that it's a question you want answered before you've decided to care, and a reason to still be there at the end. Three channels now, and a slot in the week, Friday afternoon, where I read the 48-hour and 7-day numbers on every video instead of guessing. The first review told me something about me rather than about the videos: I had been publishing in bursts, several in a day and then nothing for days, which buried half of them under my own uploads. So the schedule became a rule, five a day in fixed slots, and the newest channel started that way instead of learning it late. The other thing that changed is what I measure against: each channel is judged on its own numbers now, not against the others, and the subscribe card at the end of every video has a bar written down in advance, 0.7 subscribers per 1,000 views, or it is not earning its three seconds. That's the opposite of how I launched every product before this.",
       },
       {
         title: "Kill rules, and when to stop",
         description:
-          "Starvling was the first thing I shipped with its stopping condition written down in advance. Writing it took ten minutes in August; on decision day it turned what could have been an argument with myself into arithmetic. The surprise is that the hard part isn't the launch. It's deciding beforehand what result would make you walk away, while you still like the idea. Both channels have one now too.",
+          "Starvling was the first thing I shipped with its stopping condition written down in advance. Writing it took ten minutes in August; on decision day it turned what could have been an argument with myself into arithmetic. The surprise is that the hard part isn't the launch. It's deciding beforehand what result would make you walk away, while you still like the idea. All three channels have one now too.",
       },
       {
         title: "Deeper agentic workflows with Claude Code",
         description:
-          "Skills, subagents, and scheduled automation to ship faster in two-hour evening windows. Both Shorts channels run off a production line I built this way. The animation, the voice, and the publishing step are all code, which is the only reason one person can keep two channels fed.",
+          "Skills, subagents, and scheduled automation to ship faster in two-hour evening windows. All three Shorts channels run off a production line I built this way. The animation, the voice, and the publishing step are all code, which is the only reason one person can keep three channels fed, on three platforms each.",
       },
       {
         title: "Swift and SwiftUI",
