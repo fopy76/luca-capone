@@ -27,14 +27,14 @@ export type NowTeaserItem = {
 }
 
 // ISO date: used by <time dateTime>, JSON-LD dateModified, and sitemap lastModified.
-export const nowLastUpdated = "2026-11-23"
-export const nowLastUpdatedDisplay = "November 23, 2026"
+export const nowLastUpdated = "2026-12-14"
+export const nowLastUpdatedDisplay = "December 14, 2026"
 
 // Curated one-liners for the landing-page teaser.
 export const nowTeaserItems: NowTeaserItem[] = [
   {
     label: "Shipping",
-    text: "Thirty Shorts between two YouTube channels, five of them in the past week. Kikko and PairHabit are live and steady.",
+    text: "Six Shorts this week and the first long video, which went up on Sunday evening. Kikko and PairHabit are live and steady.",
   },
   {
     label: "Writing",
@@ -42,7 +42,7 @@ export const nowTeaserItems: NowTeaserItem[] = [
   },
   {
     label: "Learning",
-    text: "Distribution, the skill I never built. I'm practising it on short-form video, where the feedback arrives in hours instead of months. Friday's review found my posting schedule was burying my own videos.",
+    text: "Distribution, the skill I never built. I'm practising it on short-form video, where the feedback arrives in hours instead of months. This week the question was why the views were not turning into followers, and the answer was a longer video.",
   },
 ]
 
@@ -54,14 +54,14 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "Kikko",
         description:
-          "AI family assistant for schedules and school communication. On the web since July, on the App Store since September 14. Both halves are live and nothing is broken, but it hasn't had my build hours this autumn. I stopped adding features to a product nobody was finding, and went to learn the finding part somewhere cheaper. The families already using it are still using it, and that's the number I check.",
+          "AI family assistant for schedules and school communication. On the web since July, on the App Store since September 14. Both halves are live and nothing is broken, but it hasn't had my build hours since September. I stopped adding features to a product nobody was finding, and went to learn the finding part somewhere cheaper. The families already using it are still using it, and that's the number I check.",
         href: "https://kikko.ai/",
         external: true,
       },
       {
         title: "PairHabit",
         description:
-          "On the App Store. A couples habit tracker with shared micro-habits and reward stakes. Still the product I've launched the most, and still waiting on the same thing Kikko is waiting on: me getting better at distribution. A parent will type \"school email calendar\" into a search box; a couple doesn't type the reason they'd install a habit app. Easier words first, then the same lesson comes back here.",
+          "On the App Store. A couples habit tracker with shared micro-habits and reward stakes. Still the product I've launched the most, and still waiting on the same thing Kikko is waiting on: me getting better at distribution. A parent will type \"school email calendar\" into a search box; a couple doesn't type the reason they'd install a habit app. Easier words first, then the same lesson comes back here. It has the first piece of that now: a post on PairHabit's own site written for couples whose days barely overlap, aimed at the words someone would actually type rather than at people who already know the app.",
         href: "https://apps.apple.com/app/id6759855681",
         external: true,
       },
@@ -86,9 +86,9 @@ export const nowBlocks: NowBlock[] = [
     heading: "Creating",
     items: [
       {
-        title: "Two YouTube Shorts channels",
+        title: "Three YouTube channels",
         description:
-          "Both started this month, thirty Shorts between them now, five of those in the past week. Animated in code rather than filmed: no camera, no face, nothing that needs me to be presentable at 6am. I'm keeping the names to myself for now. When I last read the numbers, the best Short had about 1,500 views and the worst had four, for the same effort per video. That spread is the whole reason I'm doing it, and it teaches me more about what makes someone click than another month of planning would. Running two at once is the cheapest test I could think of for whether the format travels or the topic does. So far the topic matters more than the format. This week I also started packaging each Short for Instagram and TikTok, so one video gets three shots instead of one.",
+          "All three started in the past two months, about eighty videos between them now. Almost everything this week went to the newest one: six Shorts across Saturday and Sunday, and then the first long video, which went up on Sunday evening. Animated in code rather than filmed: no camera, no face, nothing that needs me to be presentable at 6am. I'm keeping the names to myself for now. When I last read the numbers, the best Short had about 1,500 views and the worst had four, for the same effort per video. That spread is the whole reason I'm doing it, and it teaches me more about what makes someone click than another month of planning would. The pace came down from five Shorts a day to three in fixed slots, which is the number I can hold without the quality sliding, and the next fortnight is already built and queued. Every Short goes out to Instagram and TikTok in the same week. The honest part: the other two channels have had nothing new since the end of November, because three channels and a day job do not divide evenly.",
       },
       {
         title: "Second-Act Builders",
@@ -119,22 +119,27 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "Distribution, the skill I never built",
         description:
-          "I can ship a product in a weekend. I had no idea how to get one found, and after twenty months of building I stopped pretending that was a scheduling problem. This month I moved the practice off my own products and onto two YouTube channels, because the loop there is hours instead of months: publish, read the number, publish again. I'd already worked through the marketing books and the channels that hold up. This is the part where I stop reading and run the plays, on something I don't mind getting wrong. Then I bring what works back to Kikko and PairHabit.",
+          "I can ship a product in a weekend. I had no idea how to get one found, and after twenty months of building I stopped pretending that was a scheduling problem. I moved the practice off my own products and onto three YouTube channels, because the loop there is hours instead of months: publish, read the number, publish again. I'd already worked through the marketing books and the channels that hold up. This is the part where I stop reading and run the plays, on something I don't mind getting wrong. The first piece has come back to PairHabit already, as a post written for the words someone would actually search rather than for the product.",
       },
       {
         title: "What actually makes a short get watched",
         description:
-          "The first second decides it. After that it's a question you want answered before you've decided to care, and a reason to still be there at the end. Thirty Shorts across two channels so far, and there's now a slot in the week, Friday afternoon, where I read the 48-hour and 7-day numbers on every one of them instead of guessing. The first review told me something about me rather than about the videos: I had been publishing in bursts, several in a day and then nothing for days, which buried half of them under my own uploads. The schedule turned out to matter as much as the video. That's the opposite of how I launched every product before this.",
+          "The first second decides it. After that it's a question you want answered before you've decided to care, and a reason to still be there at the end. Three channels now, and a slot in the week, Friday afternoon, where I read the 48-hour and 7-day numbers on every video instead of guessing, with a second half for Instagram where the Reels get read the same way. The first review told me something about me rather than about the videos: I had been publishing in bursts, several in a day and then nothing for days, which buried half of them under my own uploads. So the schedule became a rule. The subscribe card got tested rather than argued about: a version with the prompt earlier won on three videos, and from this week's uploads that is where it sits. Two more changes this week, both free: the cover now carries the question the video answers, and the caption asks you to send it to the person you were thinking of while you watched. That's the opposite of how I launched every product before this.",
       },
       {
         title: "Kill rules, and when to stop",
         description:
-          "Starvling was the first thing I shipped with its stopping condition written down in advance. Writing it took ten minutes in August; on decision day it turned what could have been an argument with myself into arithmetic. The surprise is that the hard part isn't the launch. It's deciding beforehand what result would make you walk away, while you still like the idea. Both channels have one now too.",
+          "Starvling was the first thing I shipped with its stopping condition written down in advance. Writing it took ten minutes in August; on decision day it turned what could have been an argument with myself into arithmetic. The surprise is that the hard part isn't the launch. It's deciding beforehand what result would make you walk away, while you still like the idea. All three channels have one now too, and so does the long video I put up this week.",
       },
       {
         title: "Deeper agentic workflows with Claude Code",
         description:
-          "Skills, subagents, and scheduled automation to ship faster in two-hour evening windows. Both Shorts channels run off a production line I built this way. The animation, the voice, and the publishing step are all code, which is the only reason one person can keep two channels fed.",
+          "Skills, subagents, and scheduled automation to ship faster in two-hour evening windows. All three Shorts channels run off a production line I built this way. The animation, the voice, and the publishing step are all code, which is the only reason one person can keep three channels fed on three platforms each, and build a long video over a weekend, without taking a day off work.",
+      },
+      {
+        title: "Whether a longer video earns a follower",
+        description:
+          "The Shorts get watched and then the watcher leaves. That is the problem I spent the first half of this week on, reading my own platform exports beside a dozen channels working the same ground, looking for where a viewer decides to follow and where they don't. What I kept arriving at is that a Short can earn a watch but rarely earns a reason to come back. So on Sunday evening the first long video went up on the newest channel. One video proves nothing, and I know it. It is live with its own stopping condition written down in advance, and in a fortnight the numbers will tell me whether the followers came from it or whether I just spent a weekend finding out they don't.",
       },
       {
         title: "Swift and SwiftUI",
