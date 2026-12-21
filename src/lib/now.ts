@@ -27,14 +27,14 @@ export type NowTeaserItem = {
 }
 
 // ISO date: used by <time dateTime>, JSON-LD dateModified, and sitemap lastModified.
-export const nowLastUpdated = "2026-11-23"
-export const nowLastUpdatedDisplay = "November 23, 2026"
+export const nowLastUpdated = "2026-12-21"
+export const nowLastUpdatedDisplay = "December 21, 2026"
 
 // Curated one-liners for the landing-page teaser.
 export const nowTeaserItems: NowTeaserItem[] = [
   {
-    label: "Shipping",
-    text: "Thirty Shorts between two YouTube channels, five of them in the past week. Kikko and PairHabit are live and steady.",
+    label: "Practising",
+    text: "A month without shipping a new feature. The evening hours went into conversations on X instead, one reply at a time, because that is the part I have always been worst at.",
   },
   {
     label: "Writing",
@@ -42,7 +42,7 @@ export const nowTeaserItems: NowTeaserItem[] = [
   },
   {
     label: "Learning",
-    text: "Distribution, the skill I never built. I'm practising it on short-form video, where the feedback arrives in hours instead of months. Friday's review found my posting schedule was burying my own videos.",
+    text: "Distribution, the skill I never built. The practice moved off video and onto daily conversation, where the people I want to reach are already talking about the problems my products solve.",
   },
 ]
 
@@ -54,7 +54,7 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "Kikko",
         description:
-          "AI family assistant for schedules and school communication. On the web since July, on the App Store since September 14. Both halves are live and nothing is broken, but it hasn't had my build hours this autumn. I stopped adding features to a product nobody was finding, and went to learn the finding part somewhere cheaper. The families already using it are still using it, and that's the number I check.",
+          "AI family assistant for schedules and school communication. On the web since July, on the App Store since September 14. Both halves are live and nothing is broken, but it hasn't had a build hour from me since November. I stopped adding features to a product nobody was finding, and went to learn the finding part somewhere cheaper. The families already using it are still using it, and that's the number I check.",
         href: "https://kikko.ai/",
         external: true,
       },
@@ -88,7 +88,7 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "Two YouTube Shorts channels",
         description:
-          "Both started this month, thirty Shorts between them now, five of those in the past week. Animated in code rather than filmed: no camera, no face, nothing that needs me to be presentable at 6am. I'm keeping the names to myself for now. When I last read the numbers, the best Short had about 1,500 views and the worst had four, for the same effort per video. That spread is the whole reason I'm doing it, and it teaches me more about what makes someone click than another month of planning would. Running two at once is the cheapest test I could think of for whether the format travels or the topic does. So far the topic matters more than the format. This week I also started packaging each Short for Instagram and TikTok, so one video gets three shots instead of one.",
+          "Both started in November, about thirty Shorts between them. Animated in code rather than filmed: no camera, no face, nothing that needs me to be presentable at 6am. I'm keeping the names to myself for now. When I last read the numbers, the best Short had about 1,500 views and the worst had four, for the same effort per video. That spread is the whole reason I started, and it taught me more about what makes someone click than another month of planning would. Running two at once was the cheapest test I could think of for whether the format travels or the topic does, and so far the topic matters more than the format. The channels are up and the back catalogue keeps working without me. This month my hours went to X instead.",
       },
       {
         title: "Second-Act Builders",
@@ -100,7 +100,7 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "Building in public",
         description:
-          "Daily progress on X (@LucaCaponeX), plus LinkedIn, YouTube, Instagram, and Reddit. The Starvling teardown ran there for two weeks with the numbers attached. The failure got the same airtime the launch did.",
+          "Daily progress on X (@LucaCaponeX), plus LinkedIn, YouTube, Instagram, and Reddit. This month X has taken nearly all of it, and the shape of it changed: most mornings now go into other people's replies rather than into posting my own updates. It is slower than a launch and it is the only thing that has put me in front of strangers week after week. The Starvling teardown ran there with the numbers attached, so the failure got the same airtime the launch did.",
         href: "https://x.com/LucaCaponeX",
         external: true,
       },
@@ -119,7 +119,7 @@ export const nowBlocks: NowBlock[] = [
       {
         title: "Distribution, the skill I never built",
         description:
-          "I can ship a product in a weekend. I had no idea how to get one found, and after twenty months of building I stopped pretending that was a scheduling problem. This month I moved the practice off my own products and onto two YouTube channels, because the loop there is hours instead of months: publish, read the number, publish again. I'd already worked through the marketing books and the channels that hold up. This is the part where I stop reading and run the plays, on something I don't mind getting wrong. Then I bring what works back to Kikko and PairHabit.",
+          "I can ship a product in a weekend. I had no idea how to get one found, and after twenty months of building I stopped pretending that was a scheduling problem. In November I moved the practice off my own products and onto two YouTube channels, because the loop there is hours instead of months: publish, read the number, publish again. This month it moved again, onto replying on X every morning. That one is slower per unit of effort, and it is the first thing I've tried that puts me in front of people while they are already describing the problem one of my products solves. I'd already worked through the marketing books and the channels that hold up. This is the part where I stop reading and run the plays. Then I bring what works back to Kikko and PairHabit.",
       },
       {
         title: "What actually makes a short get watched",
